@@ -55,19 +55,29 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><sub>03 / Компьютерный клуб · Баксан</sub></p>
+      <p><sub>03 / Цветочный магазин · Баксан</sub></p>
+      <h3>DOM|4 FLOWERS</h3>
+      <a href="https://dom4-flowers.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/dom4-flowers.jpg" width="100%" alt="DOM|4 FLOWERS — первый экран сайта"/></a>
+      <p>Интернет-магазин, кинематографическое видео, конструктор букетов, оформление заказов и админ-панель.</p>
+      <p><a href="https://dom4-flowers.vercel.app/">Открыть сайт</a> · <a href="https://tusk-studio.vercel.app/work/dom4-flowers">Кейс</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><sub>04 / Компьютерный клуб · Баксан</sub></p>
       <h3>FANTOM</h3>
       <a href="https://fantom-baksan.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/fantom.jpg" width="100%" alt="FANTOM — первый экран сайта"/></a>
       <p>Фирменная анимация вступления, игровые зоны, фотографии клуба и демонстрационный интерфейс выбора места.</p>
       <p><a href="https://fantom-baksan.vercel.app/">Открыть сайт</a> · <a href="https://tusk-studio.vercel.app/work/fantom">Кейс</a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <p><sub>04 / Барбершоп · Нальчик</sub></p>
+      <p><sub>05 / Барбершоп · Нальчик</sub></p>
       <h3>BARBER CLUB 07</h3>
       <a href="https://barberclub07.ru/"><img src="https://tusk-studio.vercel.app/previews/barber-club-07.jpg" width="100%" alt="BARBER CLUB 07 — первый экран сайта"/></a>
       <p>Анимированный первый экран и онлайн-запись.</p>
       <p><a href="https://barberclub07.ru/">Открыть сайт</a> · <a href="https://tusk-studio.vercel.app/work/barber-club-07">Кейс</a></p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -78,14 +88,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><sub>05 / Кофейня · Баксан</sub></p>
+      <p><sub>06 / Кофейня · Баксан</sub></p>
       <h3>РАССВЕТ</h3>
       <a href="https://rassvet-baksan-demo.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/rassvet.jpg" width="100%" alt="РАССВЕТ — первый экран сайта"/></a>
       <p>Тёплая визуальная система, меню и подбор напитка.</p>
       <p><a href="https://rassvet-baksan-demo.vercel.app/">Открыть сайт</a> · <a href="https://tusk-studio.vercel.app/work/rassvet">Кейс</a></p>
     </td>
     <td width="50%" valign="top">
-      <p><sub>06 / Компьютерные клубы · Пятигорск</sub></p>
+      <p><sub>07 / Компьютерные клубы · Пятигорск</sub></p>
       <h3>MIRAGE</h3>
       <a href="https://mirage-pyatigorsk-7442a5.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/mirage.jpg" width="100%" alt="MIRAGE — первый экран сайта"/></a>
       <p>Два клуба, игровые зоны, оборудование и тарифы.</p>
