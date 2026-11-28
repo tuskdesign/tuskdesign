@@ -1,88 +1,75 @@
-<a href="https://premium-developer-portfolio-chi.vercel.app/">
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/cover.png" width="100%" alt="scallym — E—26. Design × Code. Портфолио веб-разработчика" />
-</a>
+<a href="https://tusk-studio.vercel.app/"><img src="./assets/tusk-cover.svg" width="100%" alt="TUSK — Web design and development"/></a>
 
-<br />
+## Web designer & frontend developer
 
-# Frontend developer & web designer
+Создаю сайты для бизнеса: визуальная концепция, интерфейс, анимации, адаптация и публикация.
 
-Создаю сайты для бизнеса — от визуальной идеи до публикации. Люблю выразительную типографику, продуманные детали и интерфейсы, которыми удобно пользоваться с телефона.
+[Портфолио](https://tusk-studio.vercel.app/) · [Telegram](https://t.me/AIEngineerMl) · [Email](mailto:zeushev2007@gmail.com)
 
-**Лендинги · Сайты для бизнеса · Интерактивные интерфейсы**
+## Selected work / 2026
 
-<p>
-  <a href="https://premium-developer-portfolio-chi.vercel.app/"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/portfolio.svg" height="38" alt="Смотреть портфолио" /></a>
-  <a href="https://t.me/AIEngineerMl"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/telegram.svg" height="38" alt="Написать в Telegram" /></a>
-  <a href="mailto:zeushev2007@gmail.com"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/email.svg" height="38" alt="Написать на почту" /></a>
-</p>
+### 01 / KANT BRAM
 
-<br />
+<sub>Детейлинг-студия · Нальчик</sub>
 
-## Технологии и инструменты
+<a href="https://kant-bram.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/kant-bram.jpg" width="100%" alt="KANT BRAM — первый экран сайта"/></a>
 
-<p>
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/react.svg" width="64" height="75" alt="React" title="React" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/nextjs.svg" width="64" height="75" alt="Next.js" title="Next.js" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/typescript.svg" width="64" height="75" alt="TypeScript" title="TypeScript" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/javascript.svg" width="64" height="75" alt="JavaScript" title="JavaScript" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/html5.svg" width="64" height="75" alt="HTML5" title="HTML5" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/css3.svg" width="64" height="75" alt="CSS3" title="CSS3" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/vitejs.svg" width="64" height="75" alt="Vite" title="Vite" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/git.svg" width="64" height="75" alt="Git" title="Git" />
-  <img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/stack/vercel.svg" width="64" height="75" alt="Vercel" title="Vercel" />
-</p>
+Кинематографический Hero, скролл-галерея, подбор ухода и интерфейс записи.
 
-Адаптивная вёрстка, анимации и взаимодействия, базовая SEO-разметка, сборка и запуск сайта.
+[Открыть сайт](https://kant-bram.vercel.app/) · [Кейс](https://tusk-studio.vercel.app/work/kant-bram)
 
-<br />
+---
 
-## Избранные работы
+### 02 / MESTO
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><sub>01 / BARBERSHOP</sub></p>
-      <h3>GAGARIN</h3>
-      <a href="https://gagarin-barbershop.vercel.app/"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/gagarin.jpg" width="100%" alt="GAGARIN — сайт барбершопа в Баксане" /></a>
-      <p>Графит, медный акцент и настоящие фотографии барбершопа. Услуги, атмосфера и маршрут.</p>
-      <p><a href="https://gagarin-barbershop.vercel.app/">Открыть сайт ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><sub>02 / CYBER CLUB</sub></p>
-      <h3>FANTOM</h3>
-      <a href="https://fantom43.vercel.app/"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/fantom.jpg" width="100%" alt="FANTOM — сайт киберспортивного клуба в Баксане" /></a>
-      <p>Контрастная типографика, игровые зоны и пошаговый интерфейс выбора станции.</p>
-      <p><a href="https://fantom43.vercel.app/">Открыть сайт ↗</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><sub>03 / GAMING CLUBS</sub></p>
-      <h3>MIRAGE</h3>
-      <a href="https://mirage-pyatigorsk-7442a5.vercel.app/"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/mirage.jpg" width="100%" alt="MIRAGE — сайт компьютерных клубов в Пятигорске" /></a>
-      <p>Два клуба в одном интерфейсе. Оборудование, игровые пространства и сравнение тарифов.</p>
-      <p><a href="https://mirage-pyatigorsk-7442a5.vercel.app/">Открыть сайт ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><sub>04 / COFFEE SHOP · DEMO</sub></p>
-      <h3>РАССВЕТ</h3>
-      <a href="https://rassvet-baksan-demo.vercel.app/"><img src="https://raw.githubusercontent.com/scallym/scallym/main/assets/rassvet.jpg" width="100%" alt="РАССВЕТ — демо сайта кофейни в Баксане" /></a>
-      <p>Тёплая история кофейни: меню, атмосфера и экспериментальный подбор напитка под образ.</p>
-      <p><a href="https://rassvet-baksan-demo.vercel.app/">Открыть сайт ↗</a></p>
-    </td>
-  </tr>
-</table>
+<sub>Кофейня · Баксан</sub>
 
-<p><a href="https://premium-developer-portfolio-chi.vercel.app/#work">Все проекты и подробности — в портфолио ↗</a></p>
+<a href="https://mesto-baksan.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/mesto.jpg" width="100%" alt="MESTO — первый экран сайта"/></a>
 
-<br />
+Видеоистория, редакционная фотогалерея, интерактивное меню и подбор кофе.
 
-## Обсудим ваш сайт
+[Открыть сайт](https://mesto-baksan.vercel.app/) · [Кейс](https://tusk-studio.vercel.app/work/mesto)
 
-Можно написать с готовой задачей или просто рассказать о своём бизнесе. Обсудим структуру, визуальный стиль и нужные функции.
+---
 
-**[Telegram ↗](https://t.me/AIEngineerMl)** &nbsp; · &nbsp; **[zeushev2007@gmail.com](mailto:zeushev2007@gmail.com)**
+### 03 / BARBER CLUB 07
 
-<br />
+<sub>Барбершоп · Нальчик</sub>
 
-<sub>E—26 / scallym · Design → Development → Launch</sub>
+<a href="https://barberclub07.ru/"><img src="https://tusk-studio.vercel.app/previews/barber-club-07.jpg" width="100%" alt="BARBER CLUB 07 — первый экран сайта"/></a>
+
+Анимированный первый экран и онлайн-запись.
+
+[Открыть сайт](https://barberclub07.ru/) · [Кейс](https://tusk-studio.vercel.app/work/barber-club-07)
+
+---
+
+### 04 / РАССВЕТ
+
+<sub>Кофейня · Баксан</sub>
+
+<a href="https://rassvet-baksan-demo.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/rassvet.jpg" width="100%" alt="РАССВЕТ — первый экран сайта"/></a>
+
+Тёплая визуальная система, меню и подбор напитка.
+
+[Открыть сайт](https://rassvet-baksan-demo.vercel.app/) · [Кейс](https://tusk-studio.vercel.app/work/rassvet)
+
+---
+
+### 05 / MIRAGE
+
+<sub>Компьютерные клубы · Пятигорск</sub>
+
+<a href="https://mirage-pyatigorsk-7442a5.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/mirage.jpg" width="100%" alt="MIRAGE — первый экран сайта"/></a>
+
+Два клуба, игровые зоны, оборудование и тарифы.
+
+[Открыть сайт](https://mirage-pyatigorsk-7442a5.vercel.app/) · [Кейс](https://tusk-studio.vercel.app/work/mirage)
+
+---
+
+## Stack
+
+HTML · CSS · JavaScript · TypeScript · React · Next.js · Vite · Git · Vercel
+
+<sub>TUSK / 2026</sub>
