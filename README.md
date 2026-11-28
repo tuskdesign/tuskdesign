@@ -32,7 +32,19 @@
 
 ---
 
-### 03 / BARBER CLUB 07
+### 03 / FANTOM
+
+<sub>Компьютерный клуб · Баксан</sub>
+
+<a href="https://fantom-baksan.vercel.app/"><img src="https://tusk-studio.vercel.app/previews/fantom.jpg" width="100%" alt="FANTOM — первый экран сайта"/></a>
+
+Фирменная анимация вступления, игровые зоны, фотографии клуба и демонстрационный интерфейс выбора места.
+
+[Открыть сайт](https://fantom-baksan.vercel.app/) · [Кейс](https://tusk-studio.vercel.app/work/fantom)
+
+---
+
+### 04 / BARBER CLUB 07
 
 <sub>Барбершоп · Нальчик</sub>
 
@@ -44,7 +56,7 @@
 
 ---
 
-### 04 / РАССВЕТ
+### 05 / РАССВЕТ
 
 <sub>Кофейня · Баксан</sub>
 
@@ -56,7 +68,7 @@
 
 ---
 
-### 05 / MIRAGE
+### 06 / MIRAGE
 
 <sub>Компьютерные клубы · Пятигорск</sub>
 
