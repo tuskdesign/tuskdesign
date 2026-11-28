@@ -69,6 +69,18 @@
       <p><a href="https://barberclub07.ru/">Открыть сайт</a> · <a href="https://tusk-studio.vercel.app/work/barber-club-07">Кейс</a></p>
     </td>
   </tr>
+</table>
+
+<br />
+
+## Ранние работы
+
+Первые проекты — предыдущие этапы моей работы над дизайном и разработкой сайтов.
+
+<details>
+  <summary>Посмотреть ранние проекты (2)</summary>
+  <br />
+  <table>
   <tr>
     <td width="50%" valign="top">
       <p><sub>05 / Кофейня · Баксан</sub></p>
@@ -85,7 +97,8 @@
       <p><a href="https://mirage-pyatigorsk-7442a5.vercel.app/">Открыть сайт</a> · <a href="https://tusk-studio.vercel.app/work/mirage">Кейс</a></p>
     </td>
   </tr>
-</table>
+  </table>
+</details>
 
 <p><a href="https://tusk-studio.vercel.app/#work">Все проекты и подробности — в портфолио</a></p>
 
